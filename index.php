@@ -12,7 +12,7 @@
   <script src="js/chart.js"></script>
   <link href="DataTables/datatables.min.css" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
-  <script src="DataTables/dataTables.min.js"></script>
+  <script src="DataTables/datatables.min.js"></script>
 </head>
 
 <body>
